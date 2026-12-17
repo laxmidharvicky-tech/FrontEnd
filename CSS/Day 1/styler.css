@@ -1,0 +1,66 @@
+
+/* Tag Element selector */
+
+/* h1{
+    background-color: aquamarine;
+}
+ul{
+    background-color: pink;
+}
+h2{
+    background-color: antiquewhite;
+} */
+
+/* id based selection # based selection */
+
+/* #first{
+    background-color: blue;
+}
+#second{
+    background-color: chartreuse;
+} */
+
+/* class based selection . based selection  */
+
+/* .third{
+    background-color: chocolate;
+}
+.fourth{
+    background-color: cornflowerblue;
+} */
+
+/* group based selection */
+/* 
+h1,.third,#first{
+background-color: aqua;
+} */
+
+/* h1{
+    background-color: rgba(39, 0, 31, 0.355);
+}
+h2{
+    background-color: hsla(255, 50%,30%,0.6);
+} */
+
+/* h1{
+    background-color: #639747;
+} */
+
+/* font */
+/* h1{
+    font-size: 50px;
+}
+ul{
+    font-size: 20px;
+}
+li{
+    font-size: 1em;
+}
+html{
+    font-size: 40px;
+} */
+h2{
+    font-size: 2vw;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 900;
+}
