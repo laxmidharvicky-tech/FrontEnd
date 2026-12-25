@@ -1,0 +1,21 @@
+CSS - Cascading Style sheet
+1: !important
+2:inline CSS
+3:id(priority)
+4:class(priority)
+5: tag(priority)
+6: Ordering important
+-----------------------------------------------
+POSITION
+------------------------------------------------
+1- static(by default)
+2- relative(top,left,botoom.right)
+3-fixed
+4-sticky
+5-absolute
+
+relative not allow in their origina position.
+fixed leave his original position and next element take that place.
+absolute leave space and other element take that place .
+it move from his ancesstor(relative,sticky,fixed),
+if not set in his neares ancestor it move from window.
