@@ -1,0 +1,28 @@
+#container{
+    height: 200px;
+    width: 300px;
+    background-color: red;
+    position: relative;
+}
+.box{
+    height: 80px;
+    width: 120px;
+    background-color: white;
+    position: absolute;
+}
+.first{
+  left: 0px;
+    top: 0px;
+}
+.third{
+    left: 0px;
+    bottom: 0px;
+}
+.second{
+    top: 0px;
+    right: 0px;
+}
+.fourth{
+    bottom: 0px;
+    right: 0px;
+}
