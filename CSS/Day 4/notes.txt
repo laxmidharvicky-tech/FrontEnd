@@ -1,0 +1,20 @@
+flex box
+--------------------------
+flex box is used to make layout.
+mordern wesite use flexbox to create layouts.this layouts is 1D.
+flex box depend on parent --- child.
+parent is container and child is iteam.
+prent decide what child do.
+when we give flex direction row horizontaly is main axis and vertical is cross aaxis.but when we give flex direction coloumn then
+vertically is main axis and horizontaly is cross axis.
+justify content works around main axis.and flex direction decide main axis.
+align iteam works aroun cross axis.
+flex basis make increase around main axis..
+
+container
+-----------------------------
+flex,flexdirection,justify,align,flexwrap,gap
+
+child
+----------------------------------
+grow,shrink,basis,align self
